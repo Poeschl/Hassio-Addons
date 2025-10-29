@@ -6,7 +6,6 @@ The new home of my addons is: https://github.com/Poeschl-HomeAssistant-Addons/re
 
 A migration guide is available here: [migrate_from_Poeschl_repository.md](https://github.com/Poeschl-HomeAssistant-Addons/repository/blob/main/docs/migrate_from_Poeschl_repository.md)
 
-
 ---
 
 # Valetudo RE Mapper (Home Assistant Supervisor Addon)
